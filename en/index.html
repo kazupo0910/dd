@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="format-detection" content="telephone=no">
+<title>DD | Your days, not your phone’s.</title>
+<meta name="description" content="DD helps you change how you use your phone, little by little, with limits for the apps you overuse, weekly check-ins and a to-do list.">
+<link rel="icon" href="../favicon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" hreflang="ja" href="https://kazupo0910.github.io/dd/">
+<link rel="alternate" hreflang="en" href="https://kazupo0910.github.io/dd/en/">
+<link rel="alternate" hreflang="x-default" href="https://kazupo0910.github.io/dd/en/">
+</head>
+<body>
+<!-- 英語のトップ（2026-12-16 英語版）。形は日本語のトップ（../index.html）と同じ。機能の名前・見出し・説明は、英語版のアプリの使い方の案内（src/lib/intro.ts）と
+     機能の見出し（src/components/FeatureParts.tsx）の英語と同じ。いちばん上のひと言は Claude の仮。
+     画面の絵は、英語の画面（img/en。アプリの使い方の案内の英語の絵〈assets/images/guide/en〉と同じ。2026-12-17 あなた「このまま使う」） -->
+<header class="wrap top"><img class="logo" src="../img/logo.png" alt="DD"><nav class="lang" aria-label="Language"><a href="../" lang="ja" hreflang="ja">日本語</a><span class="on" aria-current="page">English</span></nav></header>
+
+<main>
+<section class="hero wrap">
+  <img class="leo" src="../img/leo.png" alt="">
+  <h1><span class="rule">Your days</span>,<br>not your phone’s.</h1>
+  <p>Little by little is fine.<br>Start with what you can, at your own pace.</p>
+  <!-- Apple のロゴは公式のバッジでしか使えないので、日本語と同じくロゴなしの札。公開したら公式のバッジに差しかえる -->
+  <span class="store"><span><small>On the App Store</small>Coming Soon</span></span>
+</section>
+
+<section class="wrap">
+  <h2 class="sec"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>What You Can Do with DD</h2>
+
+  <div class="feature">
+    <div class="fh"><img src="../img/h-block.png" alt=""><div><b>Limits</b><span>Limit the apps you overuse</span></div></div>
+    <h3>Limit the Apps You Keep Opening</h3>
+    <div class="card items">
+      <div class="it"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg></span><div><b>Scheduled Limit</b><p>Set times to stop apps, like before bed or while you work.</p></div></div>
+      <div class="it"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h10M7 20.5h10M8 3.5c0 4.5 8 4.5 8 8.5s-8 4-8 8.5M16 3.5c0 4.5-8 4.5-8 8.5"/></svg></span><div><b>Daily Limit</b><p>Set how much you can use, like “30&nbsp;min a day for social media.” Once it’s used up, the apps stay closed for the day.</p></div></div>
+    </div>
+    <div class="phone"><img src="../img/en/lock.jpg" alt="The screen for creating a limit" loading="lazy"></div>
+  </div>
+
+  <div class="feature">
+    <div class="fh"><img src="../img/h-reflect.png" alt=""><div><b>Check-in</b><span>See where you are and set a goal</span></div></div>
+    <h3>See Your Progress</h3>
+    <div class="card items">
+      <div class="it"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h12v8H9l-4 3.5V13H4z"/><path d="M16 9h4v8h-1v3l-3.5-3H11v-2"/></svg></span><div><b>Chat</b><p>Once a week, just send one screenshot to see how things changed since last week.</p></div></div>
+      <div class="it"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><rect x="5.5" y="11" width="3" height="7" rx="1"/><rect x="10.5" y="6" width="3" height="12" rx="1"/><rect x="15.5" y="9" width="3" height="9" rx="1"/></svg></span><div><b>History</b><p>See your progress so far and your time today, like “1&nbsp;hour less than last week.”</p></div></div>
+    </div>
+    <div class="phone"><img src="../img/en/talk-card.jpg" alt="The Check-in chat screen" loading="lazy"></div>
+  </div>
+
+  <div class="feature">
+    <div class="fh"><img src="../img/h-todo.png" alt=""><div><b>To-do List</b><span>Things to do with your phone down</span></div></div>
+    <h3>Use That Time for What You Want</h3>
+    <div class="card items">
+      <div class="it"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v8M8 12h8"/></svg></span><div><b>Add</b><p>Add things you want to do with your phone down, like “Read a book” or “Take a walk.”</p></div></div>
+      <div class="it"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.3 12.3l2.6 2.6 5-5.3"/></svg></span><div><b>Check Off</b><p>Check things off when they’re done. Set a time to get a reminder too.</p></div></div>
+    </div>
+    <div class="phone"><img src="../img/en/todo.jpg" alt="The To-do List screen" loading="lazy"></div>
+  </div>
+</section>
+</main>
+
+<footer class="wrap foot">
+  <nav class="card list" aria-label="Pages on this site">
+    <a href="support/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8.5 10.5h7"/></svg><span>Support &amp; Contact</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+    <a href="privacy/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/></svg><span>Privacy Policy</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+    <a href="terms/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M9.5 12h6M9.5 16h6"/></svg><span>Terms of Use</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+    <a href="../tokushoho/" hreflang="ja"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><span>Legal Notice for Japan (in Japanese)</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+    <a href="../" lang="ja" hreflang="ja"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 2.5 14.4 0 17M12 3.5c-2.5 2.6-2.5 14.4 0 17"/></svg><span>日本語</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+  </nav>
+  <p class="op">Operated by Kazuho Iinuma</p>
+</footer>
+</body>
+</html>
